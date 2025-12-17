@@ -67,10 +67,10 @@ La API ha sido probada usando **Postman**.
 ---
 
 ## 📁 Estructura del proyecto
-
-backexpress/
-│
-├── app.js
+```
+backexpress/├── app.js
 ├── package.json
 ├── .gitignore
 └── README.md
+
+```
